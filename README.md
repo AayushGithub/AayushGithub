@@ -9,7 +9,7 @@
 <a href="https://github.com/AayushGithub"><img src="https://komarev.com/ghpvc/?username=aayushgithub&label=Profile%20views&color=0e75b6&style=flat" alt="aayushgithub" /></a>
 </p>
 
-- 👨‍💻 All of my projects are available at **[My Portfolio Website](https://aayushgandhi.com)**
+- 👨‍💻 All of my projects are available at **[My Portfolio Website](https://www.aayush-gandhi.com)**
 
 - 📫 How to reach me **[aayushgandhi2001\@gmail.com](mailto:aayushgandhi2001@gmail.com?subject=Hey!)**
 
